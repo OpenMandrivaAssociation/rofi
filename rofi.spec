@@ -1,6 +1,6 @@
 Summary:	A window switcher, application launcher and dmenu replacement
 Name:		rofi
-Version:	2.0.0
+Version:	2.1.1
 Release:	1
 License:	MIT
 URL:		https://github.com/DaveDavenport/rofi
